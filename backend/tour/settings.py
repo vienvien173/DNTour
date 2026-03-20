@@ -82,7 +82,7 @@ DATABASES = {
         'ENGINE': 'django.contrib.gis.db.backends.postgis',  # Sử dụng PostGIS
         'NAME': 'dn',  # Tên cơ sở dữ liệu
         'USER': 'postgres',  # Tên người dùng
-        'PASSWORD': '1224454',  # Mật khẩu
+        'PASSWORD': '123',  # Mật khẩu
         'HOST': 'localhost',  # Host (thường là localhost nếu chạy local)
         'PORT': '5432',  # Cổng mặc định của PostgreSQL
     }
@@ -142,6 +142,6 @@ REST_FRAMEWORK = {
     'PAGE_SIZE': 6,  # Số lượng bản ghi trên mỗi trang (phù hợp với Blog Grid: 6 bài viết/trang)
 }
 
-GDAL_LIBRARY_PATH = r'C:\Users\Lenovo\.conda\envs\gis_env\Library\bin\gdal.dll'
-GEOS_LIBRARY_PATH = r'C:\Users\Lenovo\.conda\envs\gis_env\Library\bin\geos_c.dll'
+GDAL_LIBRARY_PATH = r'C:\Users\Dell\anaconda3\envs\pro_AI\Library\bin\gdal.dll'
+GEOS_LIBRARY_PATH = r'C:\Users\Dell\anaconda3\envs\pro_AI\Library\bin\geos_c.dll'
 
